@@ -195,6 +195,22 @@ export const services = [
         details: 'Confiez-nous la saisie, la mise en forme et l\'impression de votre mémoire. Nous proposons une mise en forme professionnelle sous Word et LaTeX, une correction soignée, ainsi qu\'un service d\'impression et de reliure de qualité à des tarifs étudiants.'
     },
     {
+        id: 'plantes',
+        icon: 'fa-seedling',
+        image: '/IMG/plantes/monstera-singe.png',
+        title: 'Plantes Médicinales & Décoratives',
+        link: '/services/plantes',
+        description: 'Des plantes pour soigner, décorer et apporter harmonie à votre maison.',
+        items: [
+            'Plantes médicinales et aromatiques (sauge, menthe, gingembre…)',
+            'Plantes d\'intérieur et d\'ornement',
+            'Plantes porte-bonheur et symboliques',
+            'Vertus médicinales et spirituelles de chaque plante',
+            'Conseils d\'usage et d\'entretien'
+        ],
+        details: 'Découvrez notre sélection de plantes : aromatiques et médicinales pour le bien-être, plantes d\'intérieur pour décorer, et plantes porte-bonheur chargées de symboles. Chaque plante est accompagnée de sa fiche : vertus médicinales, vertus spirituelles et conseils d\'usage ou d\'entretien.'
+    },
+    {
         id: 'aide-sociale',
         icon: 'fa-hand-holding-heart',
         image: '/IMG/aide_sociale.png',

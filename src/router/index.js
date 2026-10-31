@@ -9,6 +9,7 @@ import Vetements from '../pages/Vetements.vue'
 import CreationSitesWeb from '../pages/CreationSitesWeb.vue'
 import LocationProjecteur from '../pages/LocationProjecteur.vue'
 import MemoireSoutenance from '../pages/MemoireSoutenance.vue'
+import Plantes from '../pages/Plantes.vue'
 import AideSociale from '../pages/AideSociale.vue'
 
 const routes = [
@@ -61,6 +62,11 @@ const routes = [
         path: '/services/memoire-soutenance',
         name: 'MemoireSoutenance',
         component: MemoireSoutenance
+    },
+    {
+        path: '/services/plantes',
+        name: 'Plantes',
+        component: Plantes
     },
     {
         path: '/services/aide-sociale',
