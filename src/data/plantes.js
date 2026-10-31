@@ -242,5 +242,38 @@ export const plantes = [
         spiritual: 'À Madagascar, on l\'appelle hasina : c\'est une plante sacrée, symbole de la force vitale et du pouvoir des rois. On la plante près des maisons et des tombeaux pour protéger et bénir les lieux.',
         tipLabel: 'Entretien',
         tip: 'lumière vive sans soleil direct, arroser quand la terre est sèche. Hors de portée des animaux.'
+    },
+    {
+        id: 'arbre-a-monnaie',
+        name: 'Arbre à monnaie',
+        image: '/IMG/plantes/arbre-a-monnaie.png',
+        alt: 'Arbre à monnaie au tronc tressé en pot',
+        description: 'Pachira des zones humides d\'Amérique tropicale, au tronc souvent tressé.',
+        medicinal: 'En Amérique centrale, la médecine traditionnelle utilise l\'infusion de son écorce contre les maux de tête et d\'estomac. Ses graines grillées se mangent, mais avec modération.',
+        spiritual: 'En feng shui, il attire la chance et l\'argent. Ses cinq folioles évoquent les cinq éléments, et son tronc tressé est censé « retenir » la fortune dans la maison.',
+        tipLabel: 'Entretien',
+        tip: 'lumière vive sans soleil direct, arroser quand la terre est sèche en surface, sans eau stagnante.'
+    },
+    {
+        id: 'cycas-du-japon',
+        name: 'Cycas du Japon',
+        image: '/IMG/plantes/cycas-du-japon.png',
+        alt: 'Cycas du Japon en pot',
+        description: 'Aussi appelé sagoutier, ce « fossile vivant » du sud du Japon pousse très lentement.',
+        medicinal: 'La médecine traditionnelle chinoise a employé ses feuilles et ses graines contre la toux et les douleurs. Mais toute la plante est très toxique, surtout les graines : on ne la consomme jamais.',
+        spiritual: 'Sa lignée existait déjà au temps des dinosaures : il symbolise la longévité, l\'endurance et la sagesse. Au Japon, on le plante dans les jardins de temples comme gardien du lieu.',
+        tipLabel: 'Entretien',
+        tip: 'lumière vive, laisser sécher la terre entre deux arrosages. Très toxique, hors de portée des enfants et animaux.'
+    },
+    {
+        id: 'plante-araignee',
+        name: 'Plante araignée',
+        image: '/IMG/plantes/plante-araignee.png',
+        alt: 'Plante araignée en pot avec ses rejets',
+        description: 'Chlorophytum d\'Afrique australe aux feuilles rayées, qui fait pousser des bébés en cascade.',
+        medicinal: 'La médecine traditionnelle chinoise l\'utilise contre la toux, la bronchite et les brûlures. Elle est surtout connue pour aider à assainir l\'air intérieur. Non toxique pour l\'humain et les animaux.',
+        spiritual: 'Avec ses nombreux rejets, elle symbolise la famille, la fertilité et l\'abondance. On dit qu\'elle chasse les énergies négatives et apporte la paix dans la maison.',
+        tipLabel: 'Entretien',
+        tip: 'lumière vive sans soleil direct, garder la terre légèrement humide. Les bébés se bouturent facilement.'
     }
 ];
